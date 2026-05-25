@@ -1,0 +1,6 @@
+@CacheDemo_HostAddress = http://localhost:5127
+
+GET {{CacheDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
